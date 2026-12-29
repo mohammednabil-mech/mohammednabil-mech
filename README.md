@@ -27,7 +27,7 @@ I design, build and test mechatronic systems, from concept to working hardware. 
 Measuring the speed of multiple rotating objects without markers, using computer vision and an ESP32-S3 that synchronises LED flashes with the motion.
 
 **High-Speed Autonomous Payload Delivery Robot** · Team of three, 2025  
-Line-following robot carrying a 3 kg payload at 1.5–2 m/s, with PD control and 5-channel IR sensor fusion. Ranked first in the batch in the Mechatronics System Design Competition.
+3 kg line-following robot running at 1.5–2 m/s, with PD control and 5-channel IR sensor fusion. Ranked first in the batch in the Mechatronics System Design Competition.
 
 **Robot Futsal: Motion-Control Study** · With one teammate, 2026  
 Compared five controllers for a differential-drive robot in MATLAB/Simulink. Simulation only, with assumed model parameters.
